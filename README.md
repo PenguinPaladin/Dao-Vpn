@@ -1,0 +1,1 @@
+DAO VPN is a free Android app for private browsing. It uses VLESS + TLS to encrypt your connection, hides traffic as normal HTTPS. Simple login, no tracking, no real personal data stored. Just connect and browse safely.
